@@ -1,0 +1,25 @@
+name: KiwiHubCore
+version: 1.0.0
+main: pl.kiwihub.KiwiHub
+api-version: '1.21'
+author: KiwiHub.pl
+description: Scoreboard, TAB, ekonomia i rynek KiwiHub.pl
+
+commands:
+  rynek:
+    description: Otwiera rynek
+    usage: /rynek
+  wystaw:
+    description: Wystawia przedmiot z reki na rynek
+    usage: /wystaw <ilosc> <cena>
+  kasa:
+    description: Pokazuje twoje saldo
+    usage: /kasa
+  ekonomia:
+    description: Zarzadzanie pieniedzmi (OP)
+    usage: /ekonomia <dodaj|usun|ustaw> <gracz> <kwota>
+    permission: kiwihub.admin
+
+permissions:
+  kiwihub.admin:
+    default: op

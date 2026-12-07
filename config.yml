@@ -1,0 +1,68 @@
+# ===== Startowe wartosci nowego gracza =====
+start-kasa: 1000
+start-punkty: 1000
+
+# ===== Zabojstwa =====
+nagroda-za-zabojstwo: 100
+punkty-za-zabojstwo: 25
+punkty-strata: 15
+
+# ===== Rynek =====
+prowizja-rynek-procent: 2
+max-ofert-na-gracza: 20
+
+# ===== TAB =====
+# Ile miejsc pokazywac w topkach (na zdjeciu bylo 15, ale w jednej liscie sie nie miesci)
+tab-top-ilosc: 5
+
+# Tokeny: {nick} {kills} {deaths} {money} {points} {vpln} {ping} {online} {visits} {tps}
+# {top_zabojstw} i {top_bogaci} wstawiaja topki. Kolejnosc linii mozesz dowolnie zmieniac,
+# a niepotrzebne linie usuwac.
+tab:
+  naglowek:
+    - "&#2ED573&lKIWI&f&lHUB.PL"
+    - "&fNa serwerze rządzi &a{online} &fkróli!"
+    - " "
+    - "&#2ED573&l» TWOJE DANE «"
+    - "&#9BE87ATwój nick: &f{nick}"
+    - "&#9BE87ATwoje zabójstwa: &f{kills}"
+    - "&#9BE87ATwoje śmierci: &f{deaths}"
+    - "&#9BE87ASaldo bankowe: &f{money}"
+    - "&#9BE87ATwój ping: &f{ping}"
+    - " "
+    - "&#2ED573&l» TOP ZABÓJSTW «"
+    - "{top_zabojstw}"
+    - " "
+    - "&#2ED573&l» NAJBOGATSI GRACZE «"
+    - "{top_bogaci}"
+  stopka:
+    - " "
+    - "&#2ED573&l» INFORMACJE O SERWERZE «"
+    - "&#9BE87AGrasz na trybie: &f&lKIWIHUB"
+    - "&#9BE87AObecnie gra: &f{online} osób"
+    - "&#9BE87ATryb odwiedzono już: &f{visits} osób"
+    - "&#9BE87ATPS serwera: &f{tps}"
+    - "&#9BE87AZalecana wersja: &f1.21.4"
+    - " "
+    - "&#2ED573&l» INFORMACJE «"
+    - "&#9BE87ADołącz do społeczności"
+    - "&#9BE87ADiscord: &fdc.kiwihub.pl"
+    - "&#9BE87ADodatki zakupisz na stronie: &fkiwihub.pl"
+    - " "
+    - "&#2ED573&l» PRZYDATNE «"
+    - "&#9BE87ASprzedasz i zakupisz przedmioty: &f/rynek"
+    - "&#9BE87AZestawy serwerowe: &f/kit"
+    - "&#9BE87ANagroda discord: &f/nagrodadc"
+    - " "
+    - "&#9BE87AJesteś na: &f&lKIWIHUB &7({online} osób)"
+    - "&#9BE87ANasza społeczność: &fDC.KIWIHUB.PL"
+
+# ===== Paski na gorze ekranu (bossbar) =====
+bossbar:
+  promo-sekundy: 6
+  promo:
+    - "&#9BE87A/NAGRODA &7| &fKIWIHUB.PL &7| &a/KOD START"
+    - "&#9BE87ADISCORD: &fDC.KIWIHUB.PL"
+    - "&#9BE87ASKLEP I DODATKI: &fKIWIHUB.PL"
+    - "&#9BE87AAUTOMATYCZNE KEYALLE &fCODZIENNIE &7| &aKIWIHUB.PL"
+  powiadomienie: "&#9BE87AOdbierz nagrodę discord pod &f/nagrodadc&a! &7(dc.kiwihub.pl)"
